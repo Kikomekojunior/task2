@@ -1,11 +1,9 @@
 #include <stdio.h>
 
 int main() {
-    printf("Kikomeko Junior Juma\n");
-    printf("Programme: BSF\n");
-    printf("Reg No.: VU-BSF-2607-4353-DAY\n");
-    printf("Height:160cm  \n ");
-    printf("weight: 60KG\n ");
+    printf("Task 2\n");
+    printf("She said \'C is fun\"\n");
+    printf("c:\\ICT1202\\hello.c\n");
 
     return 0;
 }
